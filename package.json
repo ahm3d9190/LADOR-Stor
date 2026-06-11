@@ -1,0 +1,12 @@
+{
+  "name": "lador-luxury-store",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "frontend:install": "npm install --prefix frontend",
+    "frontend:dev": "npm run dev --prefix frontend",
+    "backend:dev": "php backend/artisan serve",
+    "dev": "npm run frontend:dev",
+    "install-all": "npm install --prefix frontend"
+  }
+}

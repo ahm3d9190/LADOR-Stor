@@ -1,0 +1,83 @@
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+  --secondary: #D4AF37; 
+  --secondary-dark: #AA8A2E;
+  --luxury-black: #0A0A0A;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  @apply bg-black text-white;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(
+    to right, 
+    #BF953F, 
+    #FCF6BA, 
+    #B38728, 
+    #FBF5B7, 
+    #AA8A2E
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% auto;
+}
+
+.gold-text-premium {
+  font-family: var(--font-cinzel), serif;
+  background: linear-gradient(
+    to bottom,
+    #f8e4a1 0%,
+    #d4af37 40%,
+    #b38728 60%,
+    #8a6d3b 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.animate-shimmer {
+  animation: shimmer 5s linear infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Premium Button Glow */
+.gold-border-glow:hover {
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+.font-arabic {
+  font-family: 'Cairo', sans-serif;
+}
+
+.font-english {
+  font-family: 'Montserrat', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 10px;
+}
